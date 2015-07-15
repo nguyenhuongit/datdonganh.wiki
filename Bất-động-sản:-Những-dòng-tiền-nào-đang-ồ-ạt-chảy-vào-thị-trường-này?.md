@@ -1,8 +1,7 @@
-Cùng _**><a href="http://datdonganh.com.vn/" target="_blank">đất đông anh</a>**_ luôn cập nhập thông tin về thị trường bất động sản đang có dấu hiệu lượng kiều hối, tín dụng và FDI từ đầu năm 2015 đến nay đổ vào lĩnh vực bất động sản đang có chiều hướng tăng đáng kể vừa là tín hiệu vui nhưng cũng mang lại nhiều lo ngại thời “bong bóng” lĩnh vực này quay lại.
+Cùng _**<a href="http://datdonganh.com.vn/" target="_blank">đất đông anh</a>**_ luôn cập nhập thông tin về thị trường bất động sản đang có dấu hiệu lượng kiều hối, tín dụng và FDI từ đầu năm 2015 đến nay đổ vào lĩnh vực bất động sản đang có chiều hướng tăng đáng kể vừa là tín hiệu vui nhưng cũng mang lại nhiều lo ngại thời “bong bóng” lĩnh vực này quay lại.
 
 Ngân hàng Nhà nước vừa công bố số liệu, tính đến cuối tháng 5/2015, tín dụng bất động sản đã tăng 10,89%, tăng nhanh gấp đôi so với tăng trưởng dư nợ chung toàn hệ thống là 5%. Dư nợ cho vay lĩnh vực này đạt 330.000 tỷ đồng, tăng 70% so với thời điểm đầu năm 2012, là giai đoạn siết chặt tín dụng bất động sản.
-
-http://datdonganh.com.vn/app/webroot/upload/images/bat-xong-san-nhung-dong-tien-nao-dang-o-at-chay-vao.jpg
+![](http://datdonganh.com.vn/app/webroot/upload/images/bat-xong-san-nhung-dong-tien-nao-dang-o-at-chay-vao.jpg)
 
 Tín dụng đổ mạnh vào BĐS là do trong thời gian qua thị trường nhà đất đã có thanh khoản khá tốt. Cụ thể, trong 6 tháng đầu năm 2014, theo báo cáo của Bộ Xây dựng, đã có khoảng 14.000 giao dịch bất động sản thành công. Cụ thể, Hà Nội có khoảng 7.500 giao dịch thành công, tăng gấp 2,5 lần lượng giao dịch cùng kỳ năm 2014. Còn tại TP. Hồ Chí Minh có khoảng 7.050 giao dịch thành công, tăng gấp 2,8 lần lượng giao dịch thành công cùng kỳ năm 2014.
 
